@@ -1,0 +1,35 @@
+# Build output
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper temp files
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+.factorypath
+
+# OS files
+.DS_Store
+Thumbs.db
